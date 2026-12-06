@@ -16,7 +16,7 @@ import WalkWithMeImg from '../../../assets/img/walk_with_me.png';
 import WWMIG from '../../../assets/img/partners_logos/wwg_small.png';
 import OperationChargeImg from '../../../assets/img/operation_charge.png';
 import BridgeOfKindness from '../../../assets/img/bridge_of_kindness.png';
-import VolonterRyadnina from '../../../assets/img/volonter_ryadnina.jpg'
+import VolonterRyadnina from '../../../assets/img/volonter_ryadnina_full.jpg'
 import BudMallImg from '../../../assets/img/budmall_partner_icon.jpg'
 import OkkoImg from '../../../assets/img/okko_logo.jpeg'
 import OnePlusOne from '../../../assets/img/partners_logos/1plus1-logo.png'
@@ -85,6 +85,7 @@ const Partners = ({ isMobile, lang }) => {
           {item(Avenir, 'https://avenir-franco-ukrainien.org/', 'Avenir', true)}
           {item(BridgeOfKindness, '#', 'Bridge Of Kindness', true)}
           {item(MiaMed, 'https://miamed.company/', 'MiaMed', true)}
+          {item(VolonterRyadnina, '#', 'Volonter Ryadnina Sergii')}
 
           {/* {item(DiamontBankImg, 'https://ir.diamondbackenergy.com/', 'Diamon Bank', true)} */}
           {/* {item(WalkWithMeImg, 'https://walkwithme.global/', 'Walk With Me')} */}
