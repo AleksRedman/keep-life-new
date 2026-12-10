@@ -13,7 +13,7 @@ import BudMallImg from '../../../assets/img/partners_logos_grey/logo-07.png'
 import OkkoImg from '../../../assets/img/partners_logos_grey/logo-08.png'
 import OnePlusOne from '../../../assets/img/partners_logos_grey/logo-09.png'
 import BridgeOfKindness from '../../../assets/img/partners_logos_grey/logo-10.png';
-import VolonterRyadnina from '../../../assets/img/partners_logos_grey/logo-11.png'
+// import VolonterRyadnina from '../../../assets/img/partners_logos_grey/logo-11.png'
 import ExtremeLTDImg from '../../../assets/img/partners_logos_grey/logo-12.png';
 import FirstMemImg from '../../../assets/img/partners_logos_grey/logo-13.png';
 import IcrossCanadaImg from '../../../assets/img/partners_logos_grey/logo-14.png';
@@ -26,6 +26,7 @@ import SEImg from '../../../assets/img/partners_logos_grey/logo-18.png';
 import TrallerImg from '../../../assets/img/kl_new_home3.png';
 import TrallerImgSmall from '../../../assets/img/kl_new_home3.png';
 import SolidarityImg from '../../../assets/lrmr-new-grey.png'
+import VolonterRyadnina from '../../../assets/img/volonter_ryadnina_grey.jpg'
 
 import Avenir from '../../../assets/img/partners_logos_grey/avenir-grey.png'
 import MiaMed from '../../../assets/img/partners_logos_grey/mia-med-grey.png'
@@ -132,6 +133,7 @@ const Banner = ({ onEnterChange, lang, isMobile, isScreenSmMin }) => {
           {slide(Avenir, 'https://avenir-franco-ukrainien.org/', 'Avenir')}
           {slide(BridgeOfKindness, '#', 'Bridge Of Kindness')}
           {slide(MiaMed, 'https://miamed.company/', 'MiaMed')}
+          {slide(VolonterRyadnina, '#', 'Volonter Ryadnina Sergii')}
 
 
 
